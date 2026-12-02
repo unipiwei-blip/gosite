@@ -117,6 +117,8 @@
 - 官网有流量却没询盘？三个公开改版案例拆出同一个答案: https://www.gosite.com.cn/article-conversion-cases-20261201.html
 - 翻译了却搜不到：多语言站点的三个失败模式与修正路径: https://www.gosite.com.cn/article-multilingual-failures-20261201.html
 - 68% 的搜索没有点击：2026 年末入口迁移的数据、案例与判断: https://www.gosite.com.cn/article-zero-click-trend-20261201.html
+- 从网站快速收录到被 AI 引用：robots.txt 与 llms.txt 的 GEO 新分层: https://www.gosite.com.cn/article-crawler-policy-20261202.html
+- 生活服务连锁招商官网六维度案例讲解：AI建站把品牌力写进页面: https://www.gosite.com.cn/article-franchise-case-20261202.html
 - 全球展示: https://www.gosite.com.cn/global-showcase.html
 - 案例与资讯第2页: https://www.gosite.com.cn/hub-2.html
 - 案例与资讯第3页: https://www.gosite.com.cn/hub-3.html
@@ -127,6 +129,7 @@
 - 案例与资讯第8页: https://www.gosite.com.cn/hub-8.html
 - 案例与资讯第9页: https://www.gosite.com.cn/hub-9.html
 - 案例与资讯第10页: https://www.gosite.com.cn/hub-10.html
+- 案例与资讯第11页: https://www.gosite.com.cn/hub-11.html
 - 建站观察第2页: https://www.gosite.com.cn/news-2.html
 
 ## English pages
@@ -193,4 +196,4 @@
 - Sơ đồ trang: https://www.gosite.com.cn/vi/sitemap.html
 
 Canonical domain: https://www.gosite.com.cn
-Last updated: 2026-12-01
+Last updated: 2026-12-02

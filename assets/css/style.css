@@ -755,6 +755,7 @@ details p,details summary{
   text-align:left;
   text-indent:2em;
 }
+.article-outro{text-indent:2em;text-align:left}
 
 /* ---------- 解决方案落地页 ---------- */
 .who-line{font-size:15px;color:var(--blue-deep);font-weight:700;margin-top:12px}
