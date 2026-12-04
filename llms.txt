@@ -121,6 +121,8 @@
 - 生活服务连锁招商官网六维度案例讲解：AI建站把品牌力写进页面: https://www.gosite.com.cn/article-franchise-case-20261202.html
 - 制造业中小企业官网改版六维度案例讲解：极站AI建站把产能写成询盘: https://www.gosite.com.cn/article-manufacturing-site-case-20261203.html
 - 结构化数据不是越多越好：AI建站中Organization、Article与FAQ的适用边界: https://www.gosite.com.cn/article-structured-data-boundary-20261203.html
+- 跨境极站中英双语官网六维度案例讲解：AI建站如何分配页面与询盘路径: https://www.gosite.com.cn/article-global-bilingual-case-20261204.html
+- 法诚律师团队官网六维度案例讲解：AI建站把专业分享做成可信入口: https://www.gosite.com.cn/article-law-firm-case-20261204.html
 - 全球展示: https://www.gosite.com.cn/global-showcase.html
 - 案例与资讯第2页: https://www.gosite.com.cn/hub-2.html
 - 案例与资讯第3页: https://www.gosite.com.cn/hub-3.html
@@ -198,4 +200,4 @@
 - Sơ đồ trang: https://www.gosite.com.cn/vi/sitemap.html
 
 Canonical domain: https://www.gosite.com.cn
-Last updated: 2026-12-03
+Last updated: 2026-12-04
