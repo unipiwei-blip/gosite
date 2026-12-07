@@ -207,3 +207,6 @@ Last updated: 2026-12-04
 
 - [会展服务公司官网六维度案例讲解：AI建站把展会日程与展位咨询做成入口](https://www.gosite.com.cn/article-exhibition-service-case-20261206.html): 以一家珠三角会展服务公司的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解展会日程、展位说明与咨询路径。
 - [工业备件外贸官网六维度案例讲解：极站把型号参数与询盘证据做成可信入口](https://www.gosite.com.cn/article-industrial-parts-case-20261206.html): 以一家珠三角工业备件供应商的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解型号参数、适配说明与询盘路径。
+
+- [医疗器械经销官网六维度案例讲解：AI建站把资质与产品资料做成可信入口](https://www.gosite.com.cn/article-medical-device-distributor-case-20261207.html): 以一家区域医疗器械经销机构的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解资质展示、产品资料与咨询路径。
+- [SaaS软件服务商官网六维度案例讲解：极站把能力清单与交付记录做成询盘入口](https://www.gosite.com.cn/article-saas-service-case-20261207.html): 以一家面向制造企业的SaaS软件服务商官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解能力清单、交付记录与询盘路径。
