@@ -219,3 +219,6 @@ Last updated: 2026-12-04
 
 - [第三方检验检测机构官网六维度案例讲解：极站把资质范围与报告查验做成询盘入口](https://www.gosite.com.cn/article-testing-lab-case-20261211.html): 以一家第三方检验检测机构的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解资质范围展示、报告查验与委托路径。
 - [口腔连锁官网六维度案例讲解：极站把诊疗项目与合规表达做成询盘入口](https://www.gosite.com.cn/article-dental-clinic-case-20261211.html): 以一家口腔连锁机构的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解诊疗项目、医生信息与预约路径。
+
+- [美妆出海官网六维度案例讲解：极站把注册备案信息与产品资料做成可信询盘入口](https://www.gosite.com.cn/article-cosmetics-brand-case-20261212.html): 以一家美妆出海企业的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解注册备案、功效宣称与海外询盘路径。
+- [食品企业官网六维度案例讲解：极站把产品标准与标签信息做成可信询盘入口](https://www.gosite.com.cn/article-food-label-brand-case-20261212.html): 以一家食品企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解产品标准、标签信息与经销询盘路径。
