@@ -200,31 +200,4 @@
 - Sơ đồ trang: https://www.gosite.com.cn/vi/sitemap.html
 
 Canonical domain: https://www.gosite.com.cn
-Last updated: 2026-12-04
-
-- [餐饮连锁官网六维度案例讲解：极站AI建站把门店信息做成转化入口](https://www.gosite.com.cn/article-restaurant-chain-case-20261205.html): 以一家珠三角餐饮连锁品牌的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解门店信息、菜单与加盟入口的安排方式。
-- [职业培训机构官网六维度案例讲解：AI建站把课程与资质做成可信证据](https://www.gosite.com.cn/article-vocational-training-case-20261205.html): 以一家东莞职业培训机构的官网建设需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解课程介绍、师资资质与咨询路径。
-
-- [会展服务公司官网六维度案例讲解：AI建站把展会日程与展位咨询做成入口](https://www.gosite.com.cn/article-exhibition-service-case-20261206.html): 以一家珠三角会展服务公司的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解展会日程、展位说明与咨询路径。
-- [工业备件外贸官网六维度案例讲解：极站把型号参数与询盘证据做成可信入口](https://www.gosite.com.cn/article-industrial-parts-case-20261206.html): 以一家珠三角工业备件供应商的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解型号参数、适配说明与询盘路径。
-
-- [医疗器械经销官网六维度案例讲解：AI建站把资质与产品资料做成可信入口](https://www.gosite.com.cn/article-medical-device-distributor-case-20261207.html): 以一家区域医疗器械经销机构的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解资质展示、产品资料与咨询路径。
-- [SaaS软件服务商官网六维度案例讲解：极站把能力清单与交付记录做成询盘入口](https://www.gosite.com.cn/article-saas-service-case-20261207.html): 以一家面向制造企业的SaaS软件服务商官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解能力清单、交付记录与询盘路径。
-
-- [宠物医院官网六维度案例讲解：极站 AI 建站把资质与服务流程做成信任入口](https://www.gosite.com.cn/article-pet-clinic-case-20261208.html): 以一家城市宠物医院的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解资质展示、服务流程与预约路径。
-- [跨境户外用品官网六维度案例讲解：极站把多语言与物流说明做成询盘入口](https://www.gosite.com.cn/article-crossborder-outdoor-case-20261208.html): 以一家户外用品跨境商家的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解多语言内容、物流说明与询盘路径。
-
-- [财税代理机构官网六维度案例讲解：极站把服务清单与执业信息做成询盘入口](https://www.gosite.com.cn/article-tax-agency-case-20261210.html): 以一家区域财税代理机构的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解服务清单、执业信息与咨询路径。
-- [储能设备出海官网六维度案例讲解：跨境极站把参数表与认证资料做成询盘入口](https://www.gosite.com.cn/article-energy-storage-exporter-case-20261210.html): 以一家新能源储能设备出口企业的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解参数表、认证资料与海外询盘路径。
-
-- [第三方检验检测机构官网六维度案例讲解：极站把资质范围与报告查验做成询盘入口](https://www.gosite.com.cn/article-testing-lab-case-20261211.html): 以一家第三方检验检测机构的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解资质范围展示、报告查验与委托路径。
-- [口腔连锁官网六维度案例讲解：极站把诊疗项目与合规表达做成询盘入口](https://www.gosite.com.cn/article-dental-clinic-case-20261211.html): 以一家口腔连锁机构的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解诊疗项目、医生信息与预约路径。
-
-- [美妆出海官网六维度案例讲解：极站把注册备案信息与产品资料做成可信询盘入口](https://www.gosite.com.cn/article-cosmetics-brand-case-20261212.html): 以一家美妆出海企业的官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解注册备案、功效宣称与海外询盘路径。
-- [食品企业官网六维度案例讲解：极站把产品标准与标签信息做成可信询盘入口](https://www.gosite.com.cn/article-food-label-brand-case-20261212.html): 以一家食品企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解产品标准、标签信息与经销询盘路径。
-
-- [玩具企业官网六维度案例讲解：极站把执行标准与年龄标识做成可信询盘入口](https://www.gosite.com.cn/article-toy-brand-case-20261213.html): 以一家玩具企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB 6675-2025玩具安全标准、年龄标识与经销询盘路径。
-- [充电桩出海官网六维度案例讲解：极站把产品参数与服务网络做成可信询盘入口](https://www.gosite.com.cn/article-charging-pile-case-20261213.html): 以一家充电桩企业出海需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解充电设施公开数据、产品参数与海外经销询盘路径。
-
-- [婴幼儿童装企业官网六维度案例讲解：极站把执行标准与安全类别做成可信询盘入口](https://www.gosite.com.cn/article-infant-clothing-case-20261214.html): 以一家婴幼儿童装企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB 31701-2015安全类别、年龄标识与经销询盘路径。
-- [照明企业官网六维度案例讲解：极站把执行标准与照明功率密度做成可信询盘入口](https://www.gosite.com.cn/article-lighting-company-case-20261214.html): 以一家照明企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB/T 50034-2024建筑照明设计标准、功率密度与工程询盘路径。
+Last updated: 2026-12-14
