@@ -75,10 +75,10 @@ footer a{color:#8fb6ff}
 .langbar a{padding:6px 13px;border-radius:999px;font-size:13px;font-weight:700;color:var(--muted)}
 .langbar a.on{background:var(--blue);color:#fff}
 .chooser .grid{margin-top:38px}
-.chooser .card{padding:40px 28px;cursor:pointer;transition:.25s}
+.chooser .card{padding:40px 28px;cursor:pointer;transition:.25s;color:var(--ink)}
 .chooser .card:hover{transform:translateY(-5px);border-color:var(--blue)}
 .chooser .flag{font-size:38px;margin-bottom:12px}
-.chooser h3{font-size:24px;margin-bottom:6px}
-.chooser p{font-size:14px;margin:0}
+.chooser h3{font-size:24px;margin-bottom:6px;color:var(--ink)}
+.chooser p{font-size:14px;margin:0;color:var(--muted)}
 .note{font-size:12.5px;color:#8090a6;margin-top:22px}
 @media(max-width:760px){.section{padding:54px 0}.hero{padding:74px 0 64px}.split{grid-template-columns:1fr}.langbar{right:10px;top:10px}.qrs figure{width:112px;padding:9px}.qrs img{width:84px;height:84px}th,td{padding:10px 7px;font-size:12.5px}}
