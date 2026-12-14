@@ -225,3 +225,6 @@ Last updated: 2026-12-04
 
 - [玩具企业官网六维度案例讲解：极站把执行标准与年龄标识做成可信询盘入口](https://www.gosite.com.cn/article-toy-brand-case-20261213.html): 以一家玩具企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB 6675-2025玩具安全标准、年龄标识与经销询盘路径。
 - [充电桩出海官网六维度案例讲解：极站把产品参数与服务网络做成可信询盘入口](https://www.gosite.com.cn/article-charging-pile-case-20261213.html): 以一家充电桩企业出海需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解充电设施公开数据、产品参数与海外经销询盘路径。
+
+- [婴幼儿童装企业官网六维度案例讲解：极站把执行标准与安全类别做成可信询盘入口](https://www.gosite.com.cn/article-infant-clothing-case-20261214.html): 以一家婴幼儿童装企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB 31701-2015安全类别、年龄标识与经销询盘路径。
+- [照明企业官网六维度案例讲解：极站把执行标准与照明功率密度做成可信询盘入口](https://www.gosite.com.cn/article-lighting-company-case-20261214.html): 以一家照明企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB/T 50034-2024建筑照明设计标准、功率密度与工程询盘路径。
