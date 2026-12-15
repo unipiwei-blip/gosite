@@ -201,3 +201,6 @@
 
 Canonical domain: https://www.gosite.com.cn
 Last updated: 2026-12-14
+
+- [净水设备企业官网六维度案例讲解：极站把执行标准与滤芯参数做成可信询盘入口](https://www.gosite.com.cn/article-water-purifier-case-20261215.html): 以一家净水设备企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB 5749-2022饮用水标准、滤芯参数与经销询盘路径。
+- [工业锅炉设备企业官网六维度案例讲解：极站把能效等级与检测报告做成可信询盘入口](https://www.gosite.com.cn/article-industrial-boiler-case-20261215.html): 以一家工业锅炉设备企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB 24500-2020能效等级、炉型参数与工程询盘路径。
