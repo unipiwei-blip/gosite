@@ -210,3 +210,6 @@ Last updated: 2026-12-14
 
 - [智能仓储设备企业官网六维度案例讲解：极站AI建站把电气安全与设备参数做成可信询盘入口](https://www.gosite.com.cn/article-smart-warehouse-case-20261218.html): 以一家智能仓储设备企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB/T 5226.1-2019执行标准、设备参数与工程集成询盘路径。
 - [工业自动化仪表企业官网六维度案例讲解：极站AI建站把IP防护等级与执行标准做成可信询盘入口](https://www.gosite.com.cn/article-industrial-instrument-case-20261218.html): 以一家工业自动化仪表企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB/T 4208-2017外壳防护等级、仪表参数与工程采购询盘路径。
+
+- [汽车零部件企业官网六维度案例讲解：极站AI建站把质量体系与供货参数做成可信询盘入口](https://www.gosite.com.cn/article-auto-parts-case-20261221.html): 以一家汽车零部件企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB/T 19001-2016质量管理体系、供货参数与采购询盘路径。
+- [电机生产企业官网六维度案例讲解：极站AI建站把能效等级与执行标准做成可信询盘入口](https://www.gosite.com.cn/article-motor-manufacturer-case-20261221.html): 以一家电机生产企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB 18613-2020电动机能效限定值、能效等级与工程采购询盘路径。
