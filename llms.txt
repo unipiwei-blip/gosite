@@ -216,3 +216,6 @@ Last updated: 2026-12-14
 
 - [电力变压器制造企业官网六维度案例讲解：极站AI建站把能效等级与试验资料做成可信询盘入口](https://www.gosite.com.cn/article-power-transformer-case-20261223.html): 以一家电力变压器制造企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB 20052-2024能效等级、CEL 020—2021适用范围与工程采购询盘路径。
 - [宠物食品企业官网六维度案例讲解：极站AI建站把宠物饲料标准与标签信息做成可信询盘入口](https://www.gosite.com.cn/article-pet-food-case-20261223.html): 以一家宠物食品企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解农业农村部公告第20号、宠物饲料标签规定与经销及跨境询盘路径。
+
+- [冷链物流企业官网六维度案例讲解：极站AI建站把温控记录与数据保存期限做成可信询盘入口](https://www.gosite.com.cn/article-cold-chain-logistics-case-20261225.html): 以一家冷链物流企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解GB/T 28577-2021温控与数据保存要求、GB/T 28843-2024追溯口径与仓储运输询盘路径。
+- [环保设备制造企业官网六维度案例讲解：极站AI建站把排污许可台账与设备参数做成可信询盘入口](https://www.gosite.com.cn/article-environmental-equipment-case-20261225.html): 以一家环保设备制造企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解排污许可管理条例、HJ 944-2018台账要求与工业项目询盘路径。
