@@ -222,3 +222,6 @@ Last updated: 2026-12-14
 
 - [医疗器械经营企业官网六维度案例讲解：极站AI建站把经营备案许可与销售记录口径做成可信询盘入口](https://www.gosite.com.cn/article-medical-device-distributor-case-20261227.html): 以一家医疗器械经营企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解经营分类管理与销售记录保存要求下的询盘路径。
 - [检验检测机构官网六维度案例讲解：极站AI建站把CMA资质范围与报告边界做成可信询盘入口](https://www.gosite.com.cn/article-testing-lab-case-20261227.html): 以一家检验检测机构官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解资质认定证书有效期、CMA标志使用与委托检测询盘路径。
+
+- [电梯维保服务企业官网六维度案例讲解：极站AI建站把特种设备许可与15日维保口径做成可信询盘入口](https://www.gosite.com.cn/article-elevator-maintenance-case-20261228.html): 以一家电梯维保服务企业官网需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解特种设备许可、15日维保周期与维保记录口径下的询盘路径。
+- [出口食品生产企业跨境极站六维度案例讲解：极站AI建站把海关备案号与追溯记录做成可信询盘入口](https://www.gosite.com.cn/article-export-food-manufacturer-case-20261228.html): 以一家出口食品生产企业跨境极站需求为样本，按构思定位、框架结构、风格配色、SEO、GEO、CRO 六维度拆解海关总署令第249号备案、追溯记录与运输包装标注下的海外询盘路径。
